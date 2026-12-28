@@ -35,6 +35,7 @@ If no card shows up, say "开启每天八点的全球要闻" to trigger it.
 - Whole issue stays under 3,000 Chinese characters, ideally ≤2,200
 - Want more related stocks? Just say so — the assistant asks how wide you want (core leaders 8–15 / supply chain 15–30 / broad theme 30–50), and gives up to 50 tickers
 - Saturdays and Sundays run as usual, as a pre-Monday-open read
+- A story that stays in the news for days is only listed again when there is a new development, marked "(续)"
 - On a quiet day it says so instead of padding the list
 - No stock picking, no buy/sell calls, no price targets; a roundup of public news only, not investment advice
 
@@ -125,7 +126,7 @@ ai-news-brief/
 
 ## Versions
 
-- `20261228-1724-008` — News items now end with (source MM-DD); length raised to ≤3,000 chars (ideally ≤2,200); related-stock widths re-based on total count (8–15 / 15–30 / 30–50); runs on weekends; added the "开启每天八点的全球要闻" trigger line
+- `20261228-1724-008` — News items now end with (source MM-DD); length raised to ≤3,000 chars (ideally ≤2,200); related-stock widths re-based on total count (8–15 / 15–30 / 30–50); runs on weekends; cross-day dedupe (only re-listed with a new development, marked "续"); added the "开启每天八点的全球要闻" trigger line
 - `20261228-1702-007` — Each takeaway now gets related stocks (2–3 by default; asks how wide when asked for more, max 50); "How to use" now says "your AI assistant"
 - `20261228-1654-006` — Added the daily 08:00 scheduled task; output changed to "15–20 global news items + bullish takeaways"
 - `20261228-1644-005` — README: added the "How to use" quick-start steps (Chinese and English)
