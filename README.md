@@ -8,7 +8,7 @@
 
 ### 1. 装上（只做一次）
 
-- 把仓库链接发给 Onto Mate 助手，说「把这个技能装上：https://github.com/chenchangge475-wq/ai-news-brief」
+- 把仓库链接发给你的AI助手，说「把这个技能装上：https://github.com/chenchangge475-wq/ai-news-brief」
 - 或者在本页点 `Code → Download ZIP`，把压缩包发给助手说「把这个技能装上」
 - 装好后下一轮对话生效，不用再配置
 
