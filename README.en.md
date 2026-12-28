@@ -6,7 +6,7 @@ Every morning at 8:00 it delivers a brief automatically: **15–20 major global 
 
 ### 1. Install (once)
 
-- Send the repo link to your Onto Mate assistant: "Install this skill: https://github.com/chenchangge475-wq/ai-news-brief"
+- Send the repo link to your AI assistant: "Install this skill: https://github.com/chenchangge475-wq/ai-news-brief"
 - Or click `Code → Download ZIP` on this page and hand the zip to the assistant with "install this skill"
 - It takes effect on the next turn; nothing else to configure
 
