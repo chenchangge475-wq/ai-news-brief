@@ -2,6 +2,38 @@
 
 Scan the news across sectors every day, filter for items that are clearly positive for listed stocks, and write a short summary you can read in three minutes — each item answers just three things: **which stock, why it benefits, and how long the window is**.
 
+## How to use
+
+Install once, then just ask in plain language.
+
+### 1. Install (once)
+
+- Send the repo link to your Onto Mate assistant: "Install this skill: https://github.com/chenchangge475-wq/ai-news-brief"
+- Or click `Code → Download ZIP` on this page and hand the zip to the assistant with "install this skill"
+- It takes effect on the next turn; nothing else to configure
+
+### 2. Just ask
+
+| You say | It does |
+|---|---|
+| "What's bullish today?" | Scans the last 24 hours, returns 5–8 items |
+| "Which stocks benefit from today's news?" | Same full-day scan |
+| "Semiconductors only — anything bullish this week?" | Narrows to that sector, grouped by date |
+| "Just 3 items" / "give me more" | Adjusts the count; gives fewer when there is little news |
+| "Check US stocks" / "Check Hong Kong stocks" | Switches to that market |
+| "Save me a copy" | Writes `out/利好速览-YYYY-MM-DD.md` |
+
+### 3. Make it a daily habit (optional)
+
+Say "Every morning at 8:30, send me today's bullish brief" and the assistant sets up a daily scheduled task.
+
+### First-time notes
+
+- Defaults: **China A-shares**, **last 24 hours** (18:00 previous day to now, Beijing time)
+- Each item is two lines: which stock and why it benefits, then the window and a catalyst date
+- On a quiet day it says so instead of padding the list
+- No stock picking, no buy/sell calls, no price targets; a roundup of public news only, not investment advice
+
 ## What it does
 
 1. Searches by sector (policy & macro, company filings, semiconductors, new energy, pharma, consumer, defence, pricing & supply, overseas read-through, breaking events; both Chinese and English queries)
@@ -74,6 +106,7 @@ ai-news-brief/
 
 ## Versions
 
+- `20261228-1644-005` — README: added the "How to use" quick-start steps (Chinese and English)
 - `20261228-1626-004` — Added Chinese and English READMEs
 - `20261228-1630-003` — Rebuilt as "Daily Bullish-News Brief" (cross-sector news → bullish stocks)
 - `20261228-1625-002` — Review pass (AI news brief version)
